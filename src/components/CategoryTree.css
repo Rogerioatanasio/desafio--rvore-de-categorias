@@ -1,0 +1,59 @@
+.tree-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.tree-node {
+  margin-left: 20px;
+}
+
+.node-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.node-content:hover {
+  background: #f1f3f8;
+}
+
+.expand-button {
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #e9edf5;
+  font-weight: bold;
+}
+
+.expand-button:hover {
+  background: #d8deeb;
+}
+
+.empty-space {
+  width: 26px;
+}
+
+.category-name {
+  font-size: 16px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.child-count {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.children {
+  border-left: 1px solid #d5dbe8;
+  margin-left: 13px;
+  padding-left: 12px;
+}
